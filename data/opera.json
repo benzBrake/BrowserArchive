@@ -6,22 +6,22 @@
   "products": {
     "opera": {
       "name": "Opera",
-      "version": "141.0.6089.33",
+      "version": "141.0.6089.55",
       "channels": {
         "stable": {
-          "version": "141.0.6089.33",
+          "version": "141.0.6089.55",
           "files": {
             "x64": {
-              "filename": "Opera_141.0.6089.33_Setup_x64.exe",
-              "url": "https://get.opera.com/ftp/pub/opera/desktop/141.0.6089.33/win/Opera_141.0.6089.33_Setup_x64.exe"
+              "filename": "Opera_141.0.6089.55_Setup_x64.exe",
+              "url": "https://get.opera.com/ftp/pub/opera/desktop/141.0.6089.55/win/Opera_141.0.6089.55_Setup_x64.exe"
             },
             "arm64": {
-              "filename": "Opera_141.0.6089.33_Setup_arm64.exe",
-              "url": "https://get.opera.com/ftp/pub/opera/desktop/141.0.6089.33/win/Opera_141.0.6089.33_Setup_arm64.exe"
+              "filename": "Opera_141.0.6089.55_Setup_arm64.exe",
+              "url": "https://get.opera.com/ftp/pub/opera/desktop/141.0.6089.55/win/Opera_141.0.6089.55_Setup_arm64.exe"
             },
             "x86": {
-              "filename": "Opera_141.0.6089.33_Setup.exe",
-              "url": "https://get.opera.com/ftp/pub/opera/desktop/141.0.6089.33/win/Opera_141.0.6089.33_Setup.exe"
+              "filename": "Opera_141.0.6089.55_Setup.exe",
+              "url": "https://get.opera.com/ftp/pub/opera/desktop/141.0.6089.55/win/Opera_141.0.6089.55_Setup.exe"
             }
           },
           "source": "https://autoupdate.geo.opera.com/api/verify?product=Opera&version=0.0.0.0"
@@ -44,18 +44,18 @@
     },
     "opera_gx": {
       "name": "Opera GX",
-      "version": "140.0.6074.73",
+      "version": "141.0.6089.56",
       "channels": {
         "stable": {
-          "version": "140.0.6074.73",
+          "version": "141.0.6089.56",
           "files": {
             "x64": {
-              "filename": "Opera_GX_140.0.6074.73_Setup_x64.exe",
-              "url": "https://get.opera.com/ftp/pub/opera_gx/140.0.6074.73/win/Opera_GX_140.0.6074.73_Setup_x64.exe"
+              "filename": "Opera_GX_141.0.6089.56_Setup_x64.exe",
+              "url": "https://get.opera.com/ftp/pub/opera_gx/141.0.6089.56/win/Opera_GX_141.0.6089.56_Setup_x64.exe"
             },
             "x86": {
-              "filename": "Opera_GX_140.0.6074.73_Setup.exe",
-              "url": "https://get.opera.com/ftp/pub/opera_gx/140.0.6074.73/win/Opera_GX_140.0.6074.73_Setup.exe"
+              "filename": "Opera_GX_141.0.6089.56_Setup.exe",
+              "url": "https://get.opera.com/ftp/pub/opera_gx/141.0.6089.56/win/Opera_GX_141.0.6089.56_Setup.exe"
             }
           },
           "source": "https://autoupdate.geo.opera.com/api/verify?product=Opera%20GX&version=0.0.0.0"
@@ -63,5 +63,5 @@
       }
     }
   },
-  "version": "141.0.6089.33"
+  "version": "141.0.6089.55"
 }
