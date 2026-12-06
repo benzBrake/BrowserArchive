@@ -2,7 +2,7 @@
   "schema_version": 2,
   "name": "Brave",
   "version": "1.100.62",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "source": "https://versions.brave.com/latest/brave-versions.json",
   "channels": {
     "stable": {
