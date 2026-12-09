@@ -57,24 +57,24 @@
       }
     },
     "beta": {
-      "version": "1.102.62",
-      "published": "2026-12-04T05:12:58Z",
+      "version": "1.102.65",
+      "published": "2026-12-09T05:12:40Z",
       "chrome": "159.0.8154.59",
       "files": {
         "x64": {
           "filename": "BraveBrowserStandaloneBetaSetup.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.62/BraveBrowserStandaloneBetaSetup.exe"
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.65/BraveBrowserStandaloneBetaSetup.exe"
         }
       },
       "packages": {
         "x64": {
           "installer": {
             "filename": "BraveBrowserStandaloneBetaSetup.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.62/BraveBrowserStandaloneBetaSetup.exe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.65/BraveBrowserStandaloneBetaSetup.exe"
           },
           "zip": {
-            "filename": "brave-v1.102.62-win32-x64.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.62/brave-v1.102.62-win32-x64.zip"
+            "filename": "brave-v1.102.65-win32-x64.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.65/brave-v1.102.65-win32-x64.zip"
           }
         }
       }
