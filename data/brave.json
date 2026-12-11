@@ -2,7 +2,7 @@
   "schema_version": 2,
   "name": "Brave",
   "version": "1.101.63",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "https://versions.brave.com/latest/brave-versions.json",
   "channels": {
     "stable": {
@@ -57,75 +57,75 @@
       }
     },
     "beta": {
-      "version": "1.102.65",
-      "published": "2026-12-09T05:12:40Z",
+      "version": "1.102.66",
+      "published": "2026-12-10T05:13:15Z",
       "chrome": "159.0.8154.59",
       "files": {
         "x64": {
           "filename": "BraveBrowserStandaloneBetaSetup.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.65/BraveBrowserStandaloneBetaSetup.exe"
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/BraveBrowserStandaloneBetaSetup.exe"
+        },
+        "x86": {
+          "filename": "BraveBrowserStandaloneBetaSetup32.exe",
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/BraveBrowserStandaloneBetaSetup32.exe"
+        },
+        "arm64": {
+          "filename": "BraveBrowserStandaloneBetaSetupArm64.exe",
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/BraveBrowserStandaloneBetaSetupArm64.exe"
         }
       },
       "packages": {
         "x64": {
           "installer": {
             "filename": "BraveBrowserStandaloneBetaSetup.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.65/BraveBrowserStandaloneBetaSetup.exe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/BraveBrowserStandaloneBetaSetup.exe"
           },
           "zip": {
-            "filename": "brave-v1.102.65-win32-x64.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.65/brave-v1.102.65-win32-x64.zip"
+            "filename": "brave-v1.102.66-win32-x64.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-v1.102.66-win32-x64.zip"
+          }
+        },
+        "x86": {
+          "installer": {
+            "filename": "BraveBrowserStandaloneBetaSetup32.exe",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/BraveBrowserStandaloneBetaSetup32.exe"
+          },
+          "zip": {
+            "filename": "brave-v1.102.66-win32-ia32.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-v1.102.66-win32-ia32.zip"
+          }
+        },
+        "arm64": {
+          "installer": {
+            "filename": "BraveBrowserStandaloneBetaSetupArm64.exe",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/BraveBrowserStandaloneBetaSetupArm64.exe"
+          },
+          "zip": {
+            "filename": "brave-v1.102.66-win32-arm64.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-v1.102.66-win32-arm64.zip"
           }
         }
       }
     },
     "nightly": {
-      "version": "1.103.21",
-      "published": "2026-12-09T13:20:26Z",
+      "version": "1.103.27",
+      "published": "2026-12-10T17:35:06Z",
       "chrome": "160.0.8195.11",
       "files": {
         "x64": {
           "filename": "BraveBrowserStandaloneNightlySetup.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/BraveBrowserStandaloneNightlySetup.exe"
-        },
-        "x86": {
-          "filename": "BraveBrowserStandaloneNightlySetup32.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/BraveBrowserStandaloneNightlySetup32.exe"
-        },
-        "arm64": {
-          "filename": "BraveBrowserStandaloneNightlySetupArm64.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/BraveBrowserStandaloneNightlySetupArm64.exe"
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.27/BraveBrowserStandaloneNightlySetup.exe"
         }
       },
       "packages": {
         "x64": {
           "installer": {
             "filename": "BraveBrowserStandaloneNightlySetup.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/BraveBrowserStandaloneNightlySetup.exe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.27/BraveBrowserStandaloneNightlySetup.exe"
           },
           "zip": {
-            "filename": "brave-v1.103.21-win32-x64.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/brave-v1.103.21-win32-x64.zip"
-          }
-        },
-        "x86": {
-          "installer": {
-            "filename": "BraveBrowserStandaloneNightlySetup32.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/BraveBrowserStandaloneNightlySetup32.exe"
-          },
-          "zip": {
-            "filename": "brave-v1.103.21-win32-ia32.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/brave-v1.103.21-win32-ia32.zip"
-          }
-        },
-        "arm64": {
-          "installer": {
-            "filename": "BraveBrowserStandaloneNightlySetupArm64.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/BraveBrowserStandaloneNightlySetupArm64.exe"
-          },
-          "zip": {
-            "filename": "brave-v1.103.21-win32-arm64.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.21/brave-v1.103.21-win32-arm64.zip"
+            "filename": "brave-v1.103.27-win32-x64.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.27/brave-v1.103.27-win32-x64.zip"
           }
         }
       }
