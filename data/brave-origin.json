@@ -2,7 +2,7 @@
   "schema_version": 2,
   "name": "Brave Origin",
   "version": "1.101.63",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "https://versions.brave.com/latest/brave-versions.json",
   "channels": {
     "stable": {
