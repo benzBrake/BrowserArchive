@@ -20,7 +20,7 @@
       "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_arm64.exe",
       "size": 139638784,
       "content_type": "application/x-msdos-program",
-      "download_count": 1203,
+      "download_count": 1305,
       "created_at": "2026-12-12T16:11:07Z",
       "updated_at": "2026-12-12T16:11:15Z",
       "digest": "sha256:d2961ce0428f6771988481077a1a9424160b0c0de26a16b3294dcb55c3fcc556"
@@ -30,7 +30,7 @@
       "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe",
       "size": 133816832,
       "content_type": "application/x-msdos-program",
-      "download_count": 4458,
+      "download_count": 4858,
       "created_at": "2026-12-12T16:11:07Z",
       "updated_at": "2026-12-12T16:11:15Z",
       "digest": "sha256:8429cd7d1dd5ea17125740231d7fe2f1cab537e30db237e4a96e492a9b2a3949"
@@ -40,7 +40,7 @@
       "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x86.exe",
       "size": 119106560,
       "content_type": "application/x-msdos-program",
-      "download_count": 1238,
+      "download_count": 1354,
       "created_at": "2026-12-12T16:11:07Z",
       "updated_at": "2026-12-12T16:11:13Z",
       "digest": "sha256:414a2360367fe69c3dfe8a29dcd41263892517d05c4fa884a3a37d79756aec05"
@@ -50,7 +50,7 @@
       "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_arm64.zip",
       "size": 200983126,
       "content_type": "application/zip",
-      "download_count": 1154,
+      "download_count": 1256,
       "created_at": "2026-12-12T16:11:07Z",
       "updated_at": "2026-12-12T16:11:17Z",
       "digest": "sha256:868364c7ac8a79bebee2da0281a6f1cb0c85d550e4209a8e07c45ba4f62930c1"
@@ -60,7 +60,7 @@
       "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_x64.zip",
       "size": 207323007,
       "content_type": "application/zip",
-      "download_count": 3838,
+      "download_count": 4355,
       "created_at": "2026-12-12T16:11:07Z",
       "updated_at": "2026-12-12T16:11:18Z",
       "digest": "sha256:2d0d7967644adf1c96c668bb998fef14ff631c7cfc6ccd9af451a7dd49326d83"
@@ -70,7 +70,7 @@
       "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_x86.zip",
       "size": 189789641,
       "content_type": "application/zip",
-      "download_count": 1183,
+      "download_count": 1283,
       "created_at": "2026-12-12T16:11:07Z",
       "updated_at": "2026-12-12T16:11:16Z",
       "digest": "sha256:2bfe0abb87d1d0b949609417452231a03b26040311aaf807cd87b62af2d2834c"
