@@ -1,20 +1,20 @@
 {
   "name": "Floorp",
-  "version": "12.21.5",
+  "version": "12.21.6",
   "date": "2026-12-17",
-  "source": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.5",
+  "source": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.6",
   "files": [
     {
       "filename": "floorp-stub.installer.exe",
-      "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.5/floorp-stub.installer.exe"
+      "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-stub.installer.exe"
     },
     {
       "filename": "floorp-windows-x86_64.installer.exe",
-      "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.5/floorp-windows-x86_64.installer.exe"
+      "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-windows-x86_64.installer.exe"
     },
     {
       "filename": "floorp-windows-x86_64.portable.7z",
-      "url": "https://github.com/Floorp-Projects/Floorp-Portable-v2/releases/download/v12.21.5/floorp-windows-x86_64.portable.7z"
+      "url": "https://github.com/Floorp-Projects/Floorp-Portable-v2/releases/download/v12.21.6/floorp-windows-x86_64.portable.7z"
     }
   ]
 }
