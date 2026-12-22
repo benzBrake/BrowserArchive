@@ -57,52 +57,52 @@
       }
     },
     "beta": {
-      "version": "1.102.71",
-      "published": "2026-12-17T05:13:00Z",
-      "chrome": "160.0.8195.35",
+      "version": "1.103.53",
+      "published": "2026-12-22T05:10:41Z",
+      "chrome": "160.0.8195.60",
       "files": {
         "x64": {
           "filename": "BraveOriginStandaloneBetaSetup.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/BraveOriginStandaloneBetaSetup.exe"
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/BraveOriginStandaloneBetaSetup.exe"
         },
         "x86": {
           "filename": "BraveOriginStandaloneBetaSetup32.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/BraveOriginStandaloneBetaSetup32.exe"
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/BraveOriginStandaloneBetaSetup32.exe"
         },
         "arm64": {
           "filename": "BraveOriginStandaloneBetaSetupArm64.exe",
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/BraveOriginStandaloneBetaSetupArm64.exe"
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/BraveOriginStandaloneBetaSetupArm64.exe"
         }
       },
       "packages": {
         "x64": {
           "installer": {
             "filename": "BraveOriginStandaloneBetaSetup.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/BraveOriginStandaloneBetaSetup.exe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/BraveOriginStandaloneBetaSetup.exe"
           },
           "zip": {
-            "filename": "brave-origin-v1.102.71-win32-x64.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/brave-origin-v1.102.71-win32-x64.zip"
+            "filename": "brave-origin-v1.103.53-win32-x64.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/brave-origin-v1.103.53-win32-x64.zip"
           }
         },
         "x86": {
           "installer": {
             "filename": "BraveOriginStandaloneBetaSetup32.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/BraveOriginStandaloneBetaSetup32.exe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/BraveOriginStandaloneBetaSetup32.exe"
           },
           "zip": {
-            "filename": "brave-origin-v1.102.71-win32-ia32.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/brave-origin-v1.102.71-win32-ia32.zip"
+            "filename": "brave-origin-v1.103.53-win32-ia32.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/brave-origin-v1.103.53-win32-ia32.zip"
           }
         },
         "arm64": {
           "installer": {
             "filename": "BraveOriginStandaloneBetaSetupArm64.exe",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/BraveOriginStandaloneBetaSetupArm64.exe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/BraveOriginStandaloneBetaSetupArm64.exe"
           },
           "zip": {
-            "filename": "brave-origin-v1.102.71-win32-arm64.zip",
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.71/brave-origin-v1.102.71-win32-arm64.zip"
+            "filename": "brave-origin-v1.103.53-win32-arm64.zip",
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.53/brave-origin-v1.103.53-win32-arm64.zip"
           }
         }
       }
