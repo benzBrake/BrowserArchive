@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
   "name": "Opera",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "https://autoupdate.geo.opera.com/api/verify",
   "products": {
     "opera": {
       "name": "Opera",
-      "version": "142.0.6098.45",
+      "version": "142.0.6098.63",
       "channels": {
         "stable": {
-          "version": "142.0.6098.45",
+          "version": "142.0.6098.63",
           "files": {
             "x64": {
-              "filename": "Opera_142.0.6098.45_Setup_x64.exe",
-              "url": "https://get.opera.com/ftp/pub/opera/desktop/142.0.6098.45/win/Opera_142.0.6098.45_Setup_x64.exe"
+              "filename": "Opera_142.0.6098.63_Setup_x64.exe",
+              "url": "https://get.opera.com/ftp/pub/opera/desktop/142.0.6098.63/win/Opera_142.0.6098.63_Setup_x64.exe"
             },
             "arm64": {
-              "filename": "Opera_142.0.6098.45_Setup_arm64.exe",
-              "url": "https://get.opera.com/ftp/pub/opera/desktop/142.0.6098.45/win/Opera_142.0.6098.45_Setup_arm64.exe"
+              "filename": "Opera_142.0.6098.63_Setup_arm64.exe",
+              "url": "https://get.opera.com/ftp/pub/opera/desktop/142.0.6098.63/win/Opera_142.0.6098.63_Setup_arm64.exe"
             },
             "x86": {
-              "filename": "Opera_142.0.6098.45_Setup.exe",
-              "url": "https://get.opera.com/ftp/pub/opera/desktop/142.0.6098.45/win/Opera_142.0.6098.45_Setup.exe"
+              "filename": "Opera_142.0.6098.63_Setup.exe",
+              "url": "https://get.opera.com/ftp/pub/opera/desktop/142.0.6098.63/win/Opera_142.0.6098.63_Setup.exe"
             }
           },
           "source": "https://autoupdate.geo.opera.com/api/verify?product=Opera&version=0.0.0.0"
@@ -67,5 +67,5 @@
       }
     }
   },
-  "version": "142.0.6098.45"
+  "version": "142.0.6098.63"
 }
