@@ -3,9 +3,9 @@
     "uBlock0@raymondhill.net": {
       "updates": [
         {
-          "update_hash": "sha512:465EDA4F8F5EA9039427634AD45430C85A4C8FD1AAAD729EEF061C3AF30EA23F54B41E1A102AB66F0070501C2B51E90F401E309E9D4B24F0FC48C48B906231DF",
-          "version": "1.78.0",
-          "update_link": "https://v6.gh-proxy.org/https://github.com/gorhill/uBlock/releases/download/1.78.0/uBlock0_1.78.0.firefox.signed.xpi",
+          "update_hash": "sha512:D6CCF4337C6D9FCF6A912F332DF2F75E4CA38221404131435572DDB949B3232EBA31C4D7BFACECA7824FB83C4C8A3C68B1B0E88EB0E53BE9712732FC56D60231",
+          "version": "1.78.2",
+          "update_link": "https://v6.gh-proxy.org/https://github.com/gorhill/uBlock/releases/download/1.78.2/uBlock0_1.78.2.firefox.signed.xpi",
           "applications": {
             "gecko": {
               "strict_min_version": "128.0"
