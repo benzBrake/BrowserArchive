@@ -1,54 +1,54 @@
 {
   "name": "Chrome Plus",
-  "version": "1.20.2",
-  "date": "2026-12-23",
-  "source": "https://github.com/Bush2021/chrome_plus/releases/tag/1.20.2",
+  "version": "1.21.0",
+  "date": "2026-12-24",
+  "source": "https://github.com/Bush2021/chrome_plus/releases/tag/1.21.0",
   "release": {
-    "tag_name": "1.20.2",
-    "name": "1.20.2",
-    "published_at": "2026-11-27T03:17:51Z",
-    "created_at": "2026-11-27T03:17:28Z",
-    "html_url": "https://github.com/Bush2021/chrome_plus/releases/tag/1.20.2",
-    "body": "## Fix\r\n* eccdd62 fix: check results of path and memory APIs by @Bush2021\r\n* 3c2a9ef fix: patch the about page in zstd-compressed paks by @Bush2021\r\n\r\n    > On Chrome 160.0.8184 and later, the About page shows the Chrome++ Next version line again and hides the update error. These Chrome versions compress their built-in pages with zstd instead of gzip, which Chrome++ Next could not read until now.\r\n    >\r\n    > The browser keeps the patched page in `Chrome++_PakCache.bin` in the user data directory, so only the first start after a Chrome or Chrome++ Next update spends time preparing it.\r\n    >\r\n    > `version.dll` now carries a zstd decoder and encoder, which adds about 105-115 KB depending on the architecture.\r\n\r\n* fd89177 fix: keep the gzip pak patch inside its slot by @Bush2021\r\n\r\n## Maintenance\r\n* df38f84 chore: move clang-tidy checks into .clang-tidy and add clice config by @Bush2021\r\n* d643a8b refactor: avoid string copies flagged by clang-tidy by @Bush2021\r\n* 77502f6 perf: skip the launch thread when no commands are set by @Bush2021\r\n* 12dbf5f perf: skip the pak scan in renderers after the browser misses by @Bush2021\r\n* 26b1341 perf: cache the pak patch result across browser starts by @Bush2021\r\n\r\n**Full Changelog**: https://github.com/Bush2021/chrome_plus/compare/1.20.1...1.20.2",
+    "tag_name": "1.21.0",
+    "name": "1.21.0",
+    "published_at": "2026-12-24T03:28:29Z",
+    "created_at": "2026-12-24T03:28:03Z",
+    "html_url": "https://github.com/Bush2021/chrome_plus/releases/tag/1.21.0",
+    "body": "> ⚠️ **Action Required**\n>\n> Only if you add Chrome++ Next to a browser with `setdll`: download the new `setdll.7z` and add Chrome++ to the browser again. Its DLL is now `lz32.dll` instead of `version-<arch>.dll`. If you replace only the old DLL, pages won't load.\n\n## New\n* 56f2c2e feat: write the debug log in release builds by @Bush2021\n\n    > Set `debug_log=1` in `chrome++.ini` to write `Chrome++_Debug.log` beside `chrome.exe`. It records the versions, your settings, other programs loaded into Chrome and what Chrome++ Next does, and the bug report form asks for it. It is off by default. The log holds paths and commands from your settings, so check it before you share it.\n\n## Fix\n* 15e6d6c fix: show the about page version on Chrome 162 by @Bush2021\n\n    > The Chrome++ Next version is back on the About page in Chrome 162, now in the license text at the bottom, and the update error is hidden again. `Chrome++_PakCache.bin` in the user data directory is no longer used, so you can delete it.\n\n* 5d6d071 fix: let automation tools start Chrome by @Bush2021\n\n    > **Resolves #307** - Puppeteer, Playwright, ChromeDriver and headless mode now work when they start Chrome through its `chrome.exe`. Before, they lost the browser as soon as it started.\n\n* e442089 fix: install input hooks without a module handle by @Bush2021\n\n    > Gestures and key mappings no longer stop working after many copies of Chrome++ Next have run since you signed in to Windows.\n\n* 3593e21 fix: open suggestions over bookmarks in their tab by @Bush2021\n\n    > With `open_bookmark_new_tab` on, clicking an address bar suggestion that covers a bookmark no longer opens it in a new tab. This happened since Chrome 162.\n\n* 7b5d1c2 fix: keep page accessibility off on Enter by @Bush2021\n\n    > With `open_url_new_tab` on, pressing Enter in a page no longer slows down large pages.\n\n* 852f966 fix: close one tab while Ctrl+W is held by @Bush2021\n\n    > With `keep_last_tab` on, holding Ctrl+W on two tabs closes one and keeps the other. Before, the other was replaced with a new tab.\n\n* eff689c fix: keep the last tab on quick closes by @Bush2021\n\n    > Closing tabs in quick succession no longer closes the window with `keep_last_tab` on.\n\n* 486e39f fix: keep the input language on background tabs by @Bush2021\n\n    > Opening an address in a background tab with `open_url_new_tab=2` no longer switches the input language.\n\n* bf4ec2c fix: keep the last tab on AltGr+W by @Bush2021\n\n    > Typing å with AltGr+W, on layouts such as United States-International, no longer replaces the last tab.\n\n* 4957122 fix: count pinned vertical tabs by @Bush2021\n\n    > Double click, right click and Ctrl+W now work as set on pinned vertical tabs.\n\n* 02a6a7c fix: switch one tab per wheel notch by @Bush2021\n\n    > Smooth wheels and touchpads switch one tab per notch instead of several.\n\n* 7898bad fix: switch tabs of the window under the wheel by @Bush2021\n\n    > The wheel switches tabs in the window under the cursor, even when another window or program is in front.\n\n* 4b9a750 fix: leave Shift+Enter and Ctrl+Enter to Chrome by @Bush2021\n\n    > With `open_url_new_tab` on, Shift+Enter opens a new window again, and Ctrl+Enter completes the address to `www.<text>.com`.\n\n* de07a9d fix: open one tab while Enter is held by @Bush2021\n\n    > Holding Enter with `open_url_new_tab=2` opens one tab instead of many.\n\n* c7629b7 fix: let go of right modifier keys when mapping by @Bush2021\n\n    > Key mappings work with the right Ctrl, Shift, Alt and Win keys, and no longer leave the left one stuck.\n\n* bd92f8b fix: open one tab while a mapped key is held by @Bush2021\n\n    > Holding a key that is mapped to open or close a tab or window does it once.\n\n* 8b3a7c9 fix: keep the translate key out of the page by @Bush2021\n\n    > `translate_key` now waits for the Translate bubble before it starts the translation. Before, the page could get the arrow key instead, and nothing was translated.\n\n* 0ad891f fix: mute only the Chrome the boss key hides by @Bush2021\n\n    > The boss key mutes only the Chrome it hides, not other profiles or installations.\n\n* d8264c0 fix: keep windows on top after the boss key by @Bush2021\n\n    > Windows that stay on top, such as picture-in-picture videos, still do after the boss key hides and shows them.\n\n* 0cef51e fix: start minimized when a shortcut asks to by @Bush2021\n\n    > The \"Run\" setting of a shortcut, such as \"Minimized\", now takes effect.\n\n* 57bcc30 fix: accept spaces in hotkeys and tab names by @Bush2021\n\n    > Hotkeys such as `Ctrl + F9` and names after a comma and a space in `new_tab_disable_name` now work.\n\n* 80176ef fix: ignore hotkeys with a misspelled part by @Bush2021\n\n    > A hotkey with a misspelled part is ignored. Before, `Strg+F9` as the boss key took F9 from every program.\n\n* 38a7bde fix: quote arguments the way Chrome reads them by @Bush2021\n\n    > `command_line` in `chrome++.ini` accepts quotation marks around values and switches. A `data_dir` with spaces that ends in a backslash no longer breaks the switches after it.\n\n* a5ea5dd fix: send clicks and Enter to Chrome itself by @Bush2021\n\n    > Quick right clicks on tabs each close a tab, and opening a bookmark in a new tab no longer moves the cursor.\n\n* 780cb00 fix: map a key to itself with other modifiers by @Bush2021\n\n    > Mappings that keep the letter and change only the modifiers, such as `Alt+W=Ctrl+W`, now work.\n\n## Maintenance\n* 92ea521 docs: rework issue forms and add PR template by @Bush2021\n* fc3b51a refactor: move command-line code to its own file by @Bush2021\n* 3255b49 docs: recommend %app% for the data folders by @Bush2021\n* 8d33e10 refactor: keep the DLL out of sandboxed processes by @Bush2021\n\n    > Chrome++ Next no longer loads into the processes that run web pages. Chrome's rule against other programs' DLLs stays on there, as in stock Chrome, so tools that change how pages are drawn, such as MacType, may no longer affect them.\n\n* a50aa18 refactor: keep each mouse press with its tab by @Bush2021\n* d01dd43 refactor: move hover_tab into a file of its own by @Bush2021\n* 39e1f34 refactor: install every hook through one function by @Bush2021\n* ef687af refactor: define each setting in one place by @Bush2021\n* edee701 refactor: split utils.cc by what it is for by @Bush2021\n* 411c130 refactor: return parsed hotkeys as a struct by @Bush2021\n\n`version.dll` now uses the Universal CRT of Windows 10 and later, which Chrome needs anyway, instead of VC-LTL. The archives include the license texts.\n\n**Full Changelog**: https://github.com/Bush2021/chrome_plus/compare/1.20.2...1.21.0\n",
     "prerelease": false,
     "draft": false
   },
   "files": [
     {
-      "filename": "Chrome++_v1.20.2_x86_x64_arm64.7z",
-      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.20.2/Chrome%2B%2B_v1.20.2_x86_x64_arm64.7z",
-      "size": 358535,
+      "filename": "Chrome++_v1.21.0_x86_x64_arm64.7z",
+      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/Chrome%2B%2B_v1.21.0_x86_x64_arm64.7z",
+      "size": 225137,
       "content_type": "application/x-7z-compressed",
-      "download_count": 4429,
-      "created_at": "2026-11-27T03:17:50Z",
-      "updated_at": "2026-11-27T03:17:50Z"
+      "download_count": 392,
+      "created_at": "2026-12-24T03:28:28Z",
+      "updated_at": "2026-12-24T03:28:28Z"
     },
     {
       "filename": "setdll.7z",
-      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.20.2/setdll.7z",
-      "size": 448842,
+      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/setdll.7z",
+      "size": 257983,
       "content_type": "application/x-7z-compressed",
-      "download_count": 635,
-      "created_at": "2026-11-27T03:17:50Z",
-      "updated_at": "2026-11-27T03:17:50Z"
+      "download_count": 67,
+      "created_at": "2026-12-24T03:28:28Z",
+      "updated_at": "2026-12-24T03:28:29Z"
     },
     {
       "filename": "update.json",
-      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.20.2/update.json",
+      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/update.json",
       "size": 124,
       "content_type": "application/json",
-      "download_count": 9847,
-      "created_at": "2026-11-27T03:17:50Z",
-      "updated_at": "2026-11-27T03:17:50Z"
+      "download_count": 214,
+      "created_at": "2026-12-24T03:28:28Z",
+      "updated_at": "2026-12-24T03:28:28Z"
     },
     {
       "filename": "update.json.sig",
-      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.20.2/update.json.sig",
+      "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/update.json.sig",
       "size": 88,
-      "content_type": "application/octet-stream",
-      "download_count": 5617,
-      "created_at": "2026-12-02T04:27:20Z",
-      "updated_at": "2026-12-02T04:27:21Z"
+      "content_type": "application/pgp-signature",
+      "download_count": 158,
+      "created_at": "2026-12-24T03:28:28Z",
+      "updated_at": "2026-12-24T03:28:28Z"
     }
   ]
 }
