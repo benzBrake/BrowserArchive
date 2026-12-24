@@ -19,7 +19,7 @@
       "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/Chrome%2B%2B_v1.21.0_x86_x64_arm64.7z",
       "size": 225137,
       "content_type": "application/x-7z-compressed",
-      "download_count": 392,
+      "download_count": 555,
       "created_at": "2026-12-24T03:28:28Z",
       "updated_at": "2026-12-24T03:28:28Z"
     },
@@ -28,7 +28,7 @@
       "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/setdll.7z",
       "size": 257983,
       "content_type": "application/x-7z-compressed",
-      "download_count": 67,
+      "download_count": 102,
       "created_at": "2026-12-24T03:28:28Z",
       "updated_at": "2026-12-24T03:28:29Z"
     },
@@ -37,7 +37,7 @@
       "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/update.json",
       "size": 124,
       "content_type": "application/json",
-      "download_count": 214,
+      "download_count": 375,
       "created_at": "2026-12-24T03:28:28Z",
       "updated_at": "2026-12-24T03:28:28Z"
     },
@@ -46,7 +46,7 @@
       "url": "https://github.com/Bush2021/chrome_plus/releases/download/1.21.0/update.json.sig",
       "size": 88,
       "content_type": "application/pgp-signature",
-      "download_count": 158,
+      "download_count": 288,
       "created_at": "2026-12-24T03:28:28Z",
       "updated_at": "2026-12-24T03:28:28Z"
     }
