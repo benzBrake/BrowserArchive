@@ -1,28 +1,28 @@
 {
   "name": "Waterfox",
-  "version": "6.7.10",
-  "date": "2026-12-27",
-  "source": "https://github.com/BrowserWorks/waterfox/releases/tag/6.7.10",
+  "version": "6.7.11",
+  "date": "2026-12-28",
+  "source": "https://github.com/BrowserWorks/waterfox/releases/tag/6.7.11",
   "files": [
     {
-      "filename": "Waterfox 6.7.10.dmg",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/Darwin_x86_64-aarch64/Waterfox%206.7.10.dmg"
+      "filename": "Waterfox 6.7.11.dmg",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.11/Darwin_x86_64-aarch64/Waterfox%206.7.11.dmg"
     },
     {
-      "filename": "Waterfox Setup 6.7.10.exe",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/WINNT_x86_64/Waterfox%20Setup%206.7.10.exe"
+      "filename": "Waterfox Setup 6.7.11.exe",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.11/WINNT_x86_64/Waterfox%20Setup%206.7.11.exe"
     },
     {
-      "filename": "Waterfox Setup 6.7.10.exe",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/WINNT_aarch64/Waterfox%20Setup%206.7.10.exe"
+      "filename": "Waterfox Setup 6.7.11.exe",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.11/WINNT_aarch64/Waterfox%20Setup%206.7.11.exe"
     },
     {
-      "filename": "waterfox-6.7.10.tar.bz2",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_x86_64/waterfox-6.7.10.tar.bz2"
+      "filename": "waterfox-6.7.11.tar.bz2",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.11/Linux_x86_64/waterfox-6.7.11.tar.bz2"
     },
     {
-      "filename": "waterfox-6.7.10.tar.bz2",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_aarch64/waterfox-6.7.10.tar.bz2"
+      "filename": "waterfox-6.7.11.tar.bz2",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.11/Linux_aarch64/waterfox-6.7.11.tar.bz2"
     }
   ]
 }
